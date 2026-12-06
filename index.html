@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="paper">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elektra's Wanderings — Notes from Sky, Soil, and Passing Cities</title>
+    <meta
+      name="description"
+      content="Elektra's Wanderings — travel writing and visual field notes by Elektra Eliviana from Ciwidey, Osaka, and horizons ahead."
+    />
+    <meta name="author" content="Elektra Eliviana" />
+    <meta name="theme-color" content="#FAF8F2" />
+
+    <!-- Inline Botanical SVG Favicon (zero external request) -->
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%23DFF3E4'/%3E%3Cpath d='M18 42C20 24 34 16 48 16C48 30 40 44 22 46C20 46 18 44 18 42Z' fill='%232F7D57'/%3E%3Cpath d='M22 44C28 36 35 28 45 20' stroke='%23FAF8F2' stroke-width='2.6' stroke-linecap='round' fill='none'/%3E%3C/svg%3E"
+    />
+
+    <!-- Zero-FOUC Theme Bootstrap -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("wanderings-theme");
+          var theme = saved === "twilight" ? "twilight" : "paper";
+          document.documentElement.setAttribute("data-theme", theme);
+        } catch (e) {
+          document.documentElement.setAttribute("data-theme", "paper");
+        }
+      })();
+    </script>
+
+    <!-- Editorial Typography (Google Fonts + System Fallbacks) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main-content">Skip to journeys</a>
+
+    <!-- Minimal Sticky Header -->
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="brand-mark" href="index.html" aria-label="Elektra's Wanderings Home">
+          <span class="brand-mark__leaf" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+              <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+            </svg>
+          </span>
+          <span>Elektra's Wanderings</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary">
+          <a class="nav-link" href="#journeys">Journeys</a>
+          <button
+            type="button"
+            class="theme-toggle"
+            data-theme-toggle
+            aria-pressed="false"
+            aria-label="Switch to Twilight mode"
+          >
+            <span class="theme-toggle__icon" data-theme-icon aria-hidden="true"></span>
+            <span class="theme-toggle__label" data-theme-label>Paper</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Atmospheric Sunlit-Sky & Meadow Hero -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__frame">
+          <img
+            id="hero-image"
+            class="hero__image"
+            src="assets/images/placeholders/hero-horizon.png"
+            alt="Sweeping sunlit green highland hills meeting an open cerulean sky with drifting morning clouds"
+            width="1600"
+            height="900"
+            loading="eager"
+            decoding="async"
+          />
+          <div class="hero__scrim" aria-hidden="true"></div>
+          <div class="hero__content">
+            <span class="hero__eyebrow">
+              <span class="hero__eyebrow-dot" aria-hidden="true"></span>
+              Travel Notebook &middot; Elektra Eliviana
+            </span>
+            <h1 class="hero__title" id="hero-title">Elektra's Wanderings</h1>
+            <p class="hero__subtitle" id="hero-subtitle">
+              Notes from Sky, Soil, and Passing Cities
+            </p>
+            <p class="hero__intro" id="hero-intro">
+              A slow-kept travel notebook of misty highland mornings, shifting skies, and
+              cities waited for &mdash; gathered one chapter at a time.
+            </p>
+            <a class="hero__cue" href="#journeys">
+              <span>Explore Journeys</span>
+              <span class="hero__cue-arrow" aria-hidden="true">&darr;</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Stacked Magazine-Style Destination Showcases -->
+      <section class="journeys" id="journeys" aria-labelledby="journeys-heading">
+        <div class="section-intro">
+          <div>
+            <p class="section-intro__eyebrow">Curated Chapters</p>
+            <h2 class="section-intro__title" id="journeys-heading">
+              Places &amp; Field Chronicles
+            </h2>
+          </div>
+          <p class="section-intro__count" id="journeys-count">
+            02 Chapters &middot; Curated Index
+          </p>
+        </div>
+
+        <div class="showcase-stack" id="showcase-stack">
+          <!-- Populated seamlessly from content/places.js, ciwidey.js, osaka.js -->
+        </div>
+
+        <div class="horizon-whisper" aria-label="Closing note">
+          <div class="horizon-whisper__ornament" aria-hidden="true">
+            <span class="horizon-whisper__line"></span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2v4"></path>
+              <path d="m4.93 10.93 1.41 1.41"></path>
+              <path d="M2 18h2"></path>
+              <path d="M20 18h2"></path>
+              <path d="m19.07 10.93-1.41 1.41"></path>
+              <path d="M22 22H2"></path>
+              <path d="m16 18a4 4 0 0 0-8 0"></path>
+            </svg>
+            <span class="horizon-whisper__line"></span>
+          </div>
+          <p class="horizon-whisper__text" id="closing-whisper">
+            More horizons ahead...
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Quiet Colophon Footer -->
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <p class="site-footer__credit">Written &amp; curated by Elektra Eliviana</p>
+        <nav class="site-footer__links" aria-label="Author links">
+          <a
+            class="site-footer__link"
+            href="https://elektra-eliviana-portfolio.vercel.app"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Main Portfolio</a
+          >
+          <span class="site-footer__sep" aria-hidden="true">&middot;</span>
+          <a
+            class="site-footer__link"
+            href="https://elektraeliviana.substack.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Substack</a
+          >
+        </nav>
+      </div>
+    </footer>
+
+    <!-- Plain scripts (zero fetch, zero type="module" — safe for file:// and Vercel) -->
+    <script src="content/places.js"></script>
+    <script src="content/ciwidey.js"></script>
+    <script src="content/osaka.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
